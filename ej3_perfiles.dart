@@ -1,7 +1,7 @@
 Map<String, Map<String, dynamic>> perfilesUsuario = {
   "Hardcore": {
     "prefers": ["Customizacion", "Sideloading", "RootAccess"],
-    "riskTolerance": true, // bool
+    "riskTolerance": true, 
   },
   "Ejecutivo": {
     "prefers": ["Estabilidad", "Seguridad", "SoporteCorporativo"],
@@ -51,7 +51,6 @@ Map<String, dynamic> matchPerfil(String perfilNombre) {
       }
     }
 
-    // Ajuste conservador: si NO tolera riesgo, penaliza sideload/root.
     if (!toleraRiesgo && (attrs.contains("Sideloading") || attrs.contains("RootAccess"))) {
       puntos = (puntos - 1).clamp(0, 9999);
     }

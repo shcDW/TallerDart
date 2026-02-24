@@ -14,7 +14,7 @@ Map<String, dynamic> analizarROI(
 
   for (var p in plataformas) {
     String nombre = p['name'];
-    double gasto = (p['avgSpend'] as num).toDouble(); // robusto
+    double gasto = (p['avgSpend'] as num).toDouble(); 
 
     String rentabilidad;
     if (gasto > umbralAltaRentabilidad) {
